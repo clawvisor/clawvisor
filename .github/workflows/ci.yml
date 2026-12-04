@@ -79,14 +79,15 @@ jobs:
       - run: npm ci
 
       - name: Type check
-        run: tsc --noEmit
+        run: npx tsc --noEmit
 
       - name: Build
         run: npm run build
 
   browser:
     name: Browser (Playwright)
-    runs-on: ubuntu-latest
+    # Playwright 1.55 has no Chromium build for ubuntu-26.04, which ubuntu-latest now resolves to.
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
