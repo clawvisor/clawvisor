@@ -21,7 +21,7 @@ When setup is complete, the user should have:
 
 ## Step 1: Check prerequisites
 
-Verify Go 1.25+ is installed:
+Verify Go 1.26+ is installed:
 
 ```bash
 go version
