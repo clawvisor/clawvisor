@@ -81,7 +81,7 @@ make tui      # terminal dashboard (separate terminal)
 
 `make setup` generates `config.yaml` and a `vault.key` (database, Google OAuth, intent verification). `make run` starts the server, creates an `admin@local` user, and opens the dashboard via a magic link. `make tui` auto-authenticates using the local session file.
 
-Requires Go 1.25+ and Node.js 18+. See [docs/SETUP_LOCAL.md](docs/SETUP_LOCAL.md) for details.
+Requires Go 1.26+ and Node.js 18+. See [docs/SETUP_LOCAL.md](docs/SETUP_LOCAL.md) for details.
 
 </details>
 
@@ -547,7 +547,7 @@ subscription seat on the instance at once.
 
 | Layer | Choice |
 |---|---|
-| Backend | Go 1.25+, `net/http` ServeMux |
+| Backend | Go 1.26+, `net/http` ServeMux |
 | Frontend | Vite 7 + React 18 + TypeScript + Tailwind |
 | Database | Postgres (prod) or SQLite (local), behind `Store` interface |
 | Vault | AES-256-GCM with master key (env var or keyfile) or GCP Secret Manager, behind `Vault` interface |
