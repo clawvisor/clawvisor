@@ -1,0 +1,43 @@
+README.md
+  s_6a7fbe1c0d6ae7::t_33881b6451c008 84,550
+deploy/Dockerfile
+  s_6a7fbe1c0d6ae7::t_cf9035beca9dbd 10
+docs/SETUP_LOCAL.md
+  s_6a7fbe1c0d6ae7::t_3a192c3efd4658 24
+e2e/install/Dockerfile
+  s_6a7fbe1c0d6ae7::t_74c2c8230263c1 19
+go.mod
+  s_6a7fbe1c0d6ae7::t_b4464d1a46aaff 3,28-37,39-40,42-43,46-47,82,95,116-118,121-122,124-125
+go.sum
+  s_6a7fbe1c0d6ae7::t_b7f5b95e7c84c0 116-117,159-160,224-225,234-261,269-272,275-278,281-282,287-292,295-296,303-310
+render/Dockerfile
+  s_6a7fbe1c0d6ae7::t_65866841eca9aa 10
+web/package-lock.json
+  s_295166e9fa07d0::t_644260988e8f42 15,19,1627-1629,2526-2528,2641-2643
+web/package.json
+  s_6a7fbe1c0d6ae7::t_23952484037374 17,21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "20e26da2bb35aa39da8103f1aa7a75a1687598b9",
+  "prompts": {},
+  "sessions": {
+    "s_295166e9fa07d0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "930598d1-e0f5-4afb-85db-bf4a23ba8c85",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Eric Levine <eric@clawvisor.com>"
+    },
+    "s_6a7fbe1c0d6ae7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a60a9031-3309-4d5c-9139-bbcbda02bc04",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Eric Levine <eric@clawvisor.com>"
+    }
+  }
+}
