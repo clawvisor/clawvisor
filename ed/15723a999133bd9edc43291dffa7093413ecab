@@ -1,0 +1,19 @@
+.github/workflows/ci.yml
+  s_6a7fbe1c0d6ae7::t_83259cbd99faa3 82,89-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "ed15723a999133bd9edc43291dffa7093413ecab",
+  "prompts": {},
+  "sessions": {
+    "s_6a7fbe1c0d6ae7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a60a9031-3309-4d5c-9139-bbcbda02bc04",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Eric Levine <eric@clawvisor.com>"
+    }
+  }
+}
