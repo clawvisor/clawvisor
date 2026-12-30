@@ -32,13 +32,17 @@ func Shlex(s string) ([]string, error) {
 			i++ // skip closing quote
 
 		case ch == '"':
-			// Double-quoted string: backslash escapes work inside.
+			// Double-quoted string: a backslash only escapes $ ` " \ and newline.
+			// Before any other character it is literal, so "\d+" stays \d+.
 			inToken = true
 			i++
 			for i < len(s) && s[i] != '"' {
-				if s[i] == '\\' && i+1 < len(s) {
+				if s[i] == '\\' && i+1 < len(s) && strings.IndexByte("$`\"\\\n", s[i+1]) >= 0 {
 					i++
-					current.WriteByte(s[i])
+					// An escaped newline is a line continuation and is dropped.
+					if s[i] != '\n' {
+						current.WriteByte(s[i])
+					}
 				} else {
 					current.WriteByte(s[i])
 				}
